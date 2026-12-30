@@ -1,0 +1,286 @@
+{
+  "version": "2027.1",
+  "updated": "2026-12-30",
+  "festivals": [
+    {
+      "nameEn": "English New Year",
+      "nameTe": "ఆంగ్ల సంవత్సరాది",
+      "day": 1,
+      "month": 1,
+      "year": 2027,
+      "emoji": "📅",
+      "notes": "TTD 2027 Calendar — January"
+    },
+    {
+      "nameEn": "Bhogi",
+      "nameTe": "భోగి",
+      "day": 14,
+      "month": 1,
+      "year": 2027,
+      "emoji": "🔥",
+      "notes": "Makara Sankramanam; Bhogi Teru"
+    },
+    {
+      "nameEn": "Makara Sankranti",
+      "nameTe": "మకర సంక్రాంతి",
+      "day": 15,
+      "month": 1,
+      "year": 2027,
+      "emoji": "🌾",
+      "notes": "TTD 2027 Calendar — Sankranti"
+    },
+    {
+      "nameEn": "Kanuma",
+      "nameTe": "కనుమ",
+      "day": 16,
+      "month": 1,
+      "year": 2027,
+      "emoji": "🐄",
+      "notes": "Pashuvula Panduga; Goda Parinayotsavam"
+    },
+    {
+      "nameEn": "Mukkanuma",
+      "nameTe": "ముక్కనుమ",
+      "day": 17,
+      "month": 1,
+      "year": 2027,
+      "emoji": "🪔",
+      "notes": "TTD 2027 Calendar — January"
+    },
+    {
+      "nameEn": "Vasantha Panchami",
+      "nameTe": "వసంత పంచమి",
+      "day": 11,
+      "month": 2,
+      "year": 2027,
+      "emoji": "🌼",
+      "notes": "TTD 2027 Calendar — February"
+    },
+    {
+      "nameEn": "Ratha Saptami",
+      "nameTe": "రథసప్తమి",
+      "day": 13,
+      "month": 2,
+      "year": 2027,
+      "emoji": "☀️",
+      "notes": "Kumbha Sankramanam; Sapta Vahanalu"
+    },
+    {
+      "nameEn": "Bhishmashtami",
+      "nameTe": "భీష్మాష్టమి",
+      "day": 14,
+      "month": 2,
+      "year": 2027,
+      "emoji": "🪔",
+      "notes": "TTD 2027 Calendar — February"
+    },
+    {
+      "nameEn": "Bhishma Ekadashi",
+      "nameTe": "భీష్మ ఏకాదశి",
+      "day": 17,
+      "month": 2,
+      "year": 2027,
+      "emoji": "🪷",
+      "notes": "Sarva Ekadashi"
+    },
+    {
+      "nameEn": "Magha Purnima",
+      "nameTe": "మాఘ పూర్ణిమ",
+      "day": 20,
+      "month": 2,
+      "year": 2027,
+      "emoji": "🌕",
+      "notes": "Kumaradhara Teertha Mukkoti"
+    },
+    {
+      "nameEn": "Maha Shivaratri",
+      "nameTe": "మహా శివరాత్రి",
+      "day": 6,
+      "month": 3,
+      "year": 2027,
+      "emoji": "🔱",
+      "notes": "TTD 2027 Calendar — March"
+    },
+    {
+      "nameEn": "Holi",
+      "nameTe": "హోలి పండుగ",
+      "day": 22,
+      "month": 3,
+      "year": 2027,
+      "emoji": "🎨",
+      "notes": "Sri Lakshmi Jayanti; Shalivahana Shaka 1949 start"
+    },
+    {
+      "nameEn": "Ugadi",
+      "nameTe": "ఉగాది",
+      "day": 7,
+      "month": 4,
+      "year": 2027,
+      "emoji": "🪔",
+      "icon": "ic_fest_ugadi",
+      "notes": "Plavanga Nama Samvatsaram; Vasanta Navaratri start"
+    },
+    {
+      "nameEn": "Sri Rama Navami",
+      "nameTe": "శ్రీరామనవమి",
+      "day": 15,
+      "month": 4,
+      "year": 2027,
+      "emoji": "🏹",
+      "notes": "TTD 2027 Calendar — April"
+    },
+    {
+      "nameEn": "Akshaya Tritiya",
+      "nameTe": "అక్షయ తృతీయ",
+      "day": 17,
+      "month": 5,
+      "year": 2027,
+      "emoji": "🪙",
+      "notes": "TTD 2027 Calendar — May"
+    },
+    {
+      "nameEn": "Buddha Jayanti",
+      "nameTe": "బుద్ధ జయంతి",
+      "day": 20,
+      "month": 5,
+      "year": 2027,
+      "emoji": "🪷",
+      "notes": "TTD 2027 Calendar — May"
+    },
+    {
+      "nameEn": "Eruvaka Purnima",
+      "nameTe": "ఏరువాక పూర్ణిమ",
+      "day": 18,
+      "month": 6,
+      "year": 2027,
+      "emoji": "🌕",
+      "notes": "TTD 2027 Calendar — June"
+    },
+    {
+      "nameEn": "Guru Purnima",
+      "nameTe": "గురు పూర్ణిమ",
+      "day": 18,
+      "month": 7,
+      "year": 2027,
+      "emoji": "🌕",
+      "notes": "Vyasa Purnima; Ashadha Purnima"
+    },
+    {
+      "nameEn": "Varalakshmi Vratam",
+      "nameTe": "వరలక్ష్మీ వ్రతం",
+      "day": 13,
+      "month": 8,
+      "year": 2027,
+      "emoji": "🪷",
+      "notes": "Tiruchanur Sri Padmavathi Ammavari Varalakshmi Vratam"
+    },
+    {
+      "nameEn": "Krishna Janmashtami",
+      "nameTe": "కృష్ణాష్టమి",
+      "day": 24,
+      "month": 8,
+      "year": 2027,
+      "emoji": "🪈",
+      "notes": "TTD 2027 Calendar — August"
+    },
+    {
+      "nameEn": "Varaha Jayanti",
+      "nameTe": "వరాహ జయంతి",
+      "day": 3,
+      "month": 9,
+      "year": 2027,
+      "emoji": "🪔",
+      "notes": "TTD 2027 Calendar — September"
+    },
+    {
+      "nameEn": "Vinayaka Chavithi",
+      "nameTe": "వినాయక చవితి",
+      "day": 4,
+      "month": 9,
+      "year": 2027,
+      "emoji": "🐘",
+      "notes": "TTD 2027 Calendar — September"
+    },
+    {
+      "nameEn": "Rishi Panchami",
+      "nameTe": "ఋషి పంచమి",
+      "day": 5,
+      "month": 9,
+      "year": 2027,
+      "emoji": "🪔",
+      "notes": "TTD 2027 Calendar — September"
+    },
+    {
+      "nameEn": "Vamana Jayanti",
+      "nameTe": "వామన జయంతి",
+      "day": 12,
+      "month": 9,
+      "year": 2027,
+      "emoji": "🪔",
+      "notes": "Sravana Dwadashi"
+    },
+    {
+      "nameEn": "Undralla Taddi",
+      "nameTe": "ఉండ్రాళ్ల తద్దె",
+      "day": 17,
+      "month": 9,
+      "year": 2027,
+      "emoji": "🪔",
+      "notes": "Brihatyuma Vratam; Mahalaya Paksha start (16th)"
+    },
+    {
+      "nameEn": "Mahalaya Amavasya",
+      "nameTe": "మహాలయ అమావాస్య",
+      "day": 29,
+      "month": 9,
+      "year": 2027,
+      "emoji": "🌑",
+      "notes": "TTD 2027 Calendar — September"
+    },
+    {
+      "nameEn": "Saraswati Puja",
+      "nameTe": "సరస్వతీ పూజ",
+      "day": 8,
+      "month": 10,
+      "year": 2027,
+      "emoji": "📚",
+      "notes": "Moola Nakshatram; Navaratri"
+    },
+    {
+      "nameEn": "Vijayadashami",
+      "nameTe": "విజయదశమి",
+      "day": 9,
+      "month": 10,
+      "year": 2027,
+      "emoji": "🏹",
+      "notes": "Dussehra"
+    },
+    {
+      "nameEn": "Deepavali",
+      "nameTe": "దీపావళి",
+      "day": 28,
+      "month": 10,
+      "year": 2027,
+      "emoji": "🪔",
+      "notes": "TTD 2027 Calendar — October"
+    },
+    {
+      "nameEn": "Karthika Purnima",
+      "nameTe": "కార్తీక పూర్ణిమ",
+      "day": 12,
+      "month": 11,
+      "year": 2027,
+      "emoji": "🌕",
+      "notes": "Jwala Toranam"
+    },
+    {
+      "nameEn": "Gita Jayanti",
+      "nameTe": "గీతా జయంతి",
+      "day": 12,
+      "month": 12,
+      "year": 2027,
+      "emoji": "📖",
+      "notes": "Sarva Ekadashi"
+    }
+  ]
+}
